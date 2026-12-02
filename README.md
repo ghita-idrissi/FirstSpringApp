@@ -1,18 +1,48 @@
 # First Spring App
 
-A simple web application developed using the Spring Framework and Spring Boot.
+## 1. Application Description
 
-## Technologies
+This project is a simple web application developed using Spring Boot.
+
+The application displays a greeting message on a web page. It provides a `/greeting` endpoint that accepts an optional `name` parameter.
+
+If the user does not provide a name, the application displays "Hello, World!". If a name is provided, the application displays a personalized greeting.
+
+The page is rendered using a Thymeleaf HTML template and includes the Vistula University logo.
+
+## 2. Technologies Used
+
 - Java
 - Spring Boot
-- Spring Web
+- Spring Web (Spring MVC)
+- Thymeleaf
+- HTML
+- Maven
 
-## Features
-- Displays a greeting message through a web page.
-- Uses a Spring Boot controller.
-- Uses Thymeleaf HTML templates.
+## 3. Application Use Cases
 
-## Project Structure
-- `HelloController.java` – handles the web request.
-- `greeting.html` – displays the greeting page.
-- `FirstSpringAppApplication.java` – main application class.
+### Use Case 1: Default Greeting
+
+**URL:**
+`http://localhost:8080/greeting`
+
+**Expected result:**
+The page displays: Hello, World!
+
+### Use Case 2: Personalized Greeting
+
+**URL:**
+`http://localhost:8080/greeting?name=Ghita`
+
+**Expected result:**
+The page displays: Hello, Ghita!
+
+## 4. Screenshots
+
+### Default Greeting
+
+![Default Greeting](screenshots/default-greeting.png)
+
+### Personalized Greeting
+
+![Personalized Greeting](screenshots/personalized-greeting.png)
