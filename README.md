@@ -41,8 +41,8 @@ The page displays: Hello, Ghita!
 
 ### Default Greeting
 
-![Default Greeting](screenshots/default-greeting.png)
+![Default Greeting](Screenshot%202026-12-02%20at%2022.14.14.png)
 
 ### Personalized Greeting
 
-![Personalized Greeting](screenshots/personalized-greeting.png)
+![Personalized Greeting](Screenshot%202026-12-02%20at%2022.14.48.png)
